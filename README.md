@@ -14,13 +14,13 @@ x install tabby
 
 ## Code insight
 
-Total: **36,871** lines of code across **508** files in the top 5 languages.
+Total: **37,401** lines of code across **515** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 26,852 | 1,644 | 3,748 | 312 |
+| TypeScript | 27,207 | 1,698 | 3,799 | 316 |
 | Pug | 3,513 | 1 | 420 | 62 |
-| JavaScript | 2,074 | 18 | 132 | 39 |
+| JavaScript | 2,249 | 22 | 152 | 42 |
 | Sass | 2,054 | 25 | 426 | 45 |
 | Json | 1,128 | 0 | 0 | 50 |
 
@@ -33,27 +33,27 @@ Total: **36,871** lines of code across **508** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.238` (2026-10-07)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-01
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 75,667 · **Forks**: 4,365 · **Open issues**: 6,428 · **Contributors**: 235
+- **Stars**: 75,678 · **Forks**: 4,371 · **Open issues**: 6,434 · **Contributors**: 237
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 1677 · **Open PRs**: 128 · **Closed issues**: 3820 · **Open issues**: 2608 · **Commits**: 6629
+- **Releases**: 212 · **Merged PRs**: 1682 · **Open PRs**: 129 · **Closed issues**: 3830 · **Open issues**: 2604 · **Commits**: 6634
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 16 | 23 | 12 | 14 | 35 |
-| last60d | 2026-10-02 | 1 | 37 | 64 | 22 | 32 | 35 |
-| 90d | 2026-09-02 | 3 | 61 | 88 | 34 | 60 | 105 |
-| last180d | 2026-06-04 | 4 | 114 | 118 | 78 | 154 | 157 |
-| 360d | 2025-12-06 | 9 | 174 | 124 | 191 | 334 | 242 |
-| last720d | 2024-12-11 | 22 | 209 | 125 | 450 | 770 | 381 |
+| 30d | 2026-11-02 | 0 | 19 | 26 | 13 | 13 | 40 |
+| last60d | 2026-10-03 | 1 | 40 | 63 | 23 | 32 | 40 |
+| 90d | 2026-09-03 | 3 | 65 | 90 | 35 | 59 | 110 |
+| last180d | 2026-06-05 | 4 | 118 | 120 | 79 | 152 | 162 |
+| 360d | 2025-12-07 | 9 | 179 | 126 | 192 | 334 | 247 |
+| last720d | 2024-12-12 | 22 | 214 | 127 | 451 | 769 | 386 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for tabby lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:36:41Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:35:32Z._
