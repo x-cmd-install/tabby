@@ -38,22 +38,22 @@ Total: **37,401** lines of code across **515** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 75,696 · **Forks**: 4,370 · **Open issues**: 6,438 · **Contributors**: 237
+- **Stars**: 75,712 · **Forks**: 4,371 · **Open issues**: 6,439 · **Contributors**: 237
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 1682 · **Open PRs**: 131 · **Closed issues**: 3830 · **Open issues**: 2608 · **Commits**: 6634
+- **Releases**: 212 · **Merged PRs**: 1682 · **Open PRs**: 132 · **Closed issues**: 3830 · **Open issues**: 2609 · **Commits**: 6634
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 19 | 28 | 11 | 15 | 40 |
-| last60d | 2026-10-05 | 1 | 40 | 63 | 23 | 35 | 40 |
-| 90d | 2026-09-05 | 3 | 64 | 92 | 35 | 63 | 110 |
-| last180d | 2026-06-07 | 4 | 118 | 122 | 79 | 156 | 162 |
-| 360d | 2025-12-09 | 9 | 179 | 128 | 192 | 338 | 247 |
-| last720d | 2024-12-14 | 22 | 214 | 129 | 449 | 771 | 386 |
+| 30d | 2026-11-05 | 0 | 19 | 30 | 9 | 16 | 40 |
+| last60d | 2026-10-06 | 1 | 40 | 59 | 23 | 34 | 40 |
+| 90d | 2026-09-06 | 3 | 62 | 93 | 34 | 64 | 110 |
+| last180d | 2026-06-08 | 4 | 118 | 123 | 76 | 157 | 162 |
+| 360d | 2025-12-10 | 9 | 179 | 129 | 192 | 339 | 247 |
+| last720d | 2024-12-15 | 22 | 214 | 130 | 449 | 772 | 386 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for tabby lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:31:43Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:01:52Z._
